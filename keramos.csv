@@ -1,0 +1,26 @@
+societe;adresse;date;designation;quantite;prix_unitaire_ht;tva;timbre;total_ttc;mf;n_facture;total ht
+KERAMOS;zone industrielle Nabeul;31/01/2025;Pack 1 ( planche + tasse);20;12;0;1;511;1537480S/C/N/000;005/2025;510
+KERAMOS;zone industrielle Nabeul;31/01/2025;Pack 2 ( 2 tasse + 2 sous tasse + plateau);10;27;0;1;511;1537480S/C/N/000;005/2025;510
+KERAMOS;zone industrielle Nabeul;13/02/2025;Pack 1 ( Tasse + planche);10;12;0;1;256;1537480S/C/N/000;009/2025;255
+KERAMOS;zone industrielle Nabeul;13/02/2025;Pack 2 ( 2 tasse + 2 sous tasses + plateau);5;27;0;1;256;1537480S/C/N/000;009/2025;255
+KERAMOS;zone industrielle Nabeul;06/05/2025;Tasse + planche;20;12;0;1;241;1537480S/C/N/000;;240
+KERAMOS;zone industrielle Nabeul;27/11/2025;tasse+ planche;3;12;0;0;100;1537480S/C/N/000;;100
+KERAMOS;zone industrielle Nabeul;27/11/2025;tasse+ sous tasse;5;8;0;0;100;1537480S/C/N/000;;100
+KERAMOS;zone industrielle Nabeul;27/11/2025;tasse+ sous tasse;3;8;0;0;100;1537480S/C/N/000;;100
+KERAMOS;zone industrielle Nabeul;15/08/2025;tasse + sous tasse ;5;8;0;0;60;1537480S/C/N/000;;60
+KERAMOS;zone industrielle Nabeul;15/08/2025;T cœur;5;4;0;0;60;1537480S/C/N/000;;60
+KERAMOS;zone industrielle Nabeul;22/04/2025;Pack 1 ( 2 tasse + 2 sous tasses + plateau);15;27;0;1;406;1537480S/C/N/000;0018/2025;405
+KERAMOS;zone industrielle Nabeul;14/08/2025;poisson;4;45;0;0;1125;1537480S/C/N/000;;1125
+KERAMOS;zone industrielle Nabeul;14/08/2025;tasse + sous tasse nouvelle collection;63;15;0;0;1125;1537480S/C/N/000;;1125
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + sous tasse fleur;5;9;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + sous tasse fleur orange;5;9;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + sous tasse fleur blue;5;9;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + planche fleur;5;12;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + planche ;5;12;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + sous tasse cœur;5;9;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + planche cœur;5;12;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;26/08/2025;tasse + sous tasse nouvelle collection;15;15;0;0;565;1537480S/C/N/000;;565
+KERAMOS;zone industrielle Nabeul;27/10/2025;tasse + sous tasse cœur;10;;0;0;190;1537480S/C/N/000;004/2025;190
+KERAMOS;zone industrielle Nabeul;27/10/2025;tasse + sous tasse bleu;5;;0;0;190;1537480S/C/N/000;004/2025;190
+KERAMOS;zone industrielle Nabeul;27/10/2025;tasse + 6 planche;3;;0;0;190;1537480S/C/N/000;004/2025;190
+KERAMOS;zone industrielle Nabeul;27/10/2025;tasse + sous tasse bublle;2;;0;0;190;1537480S/C/N/000;004/2025;190

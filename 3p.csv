@@ -1,0 +1,4 @@
+societe;adresse;date;num_facture;designation;quantite;pu.htva;tva;timbre;net_a_payer;fodec;t.htva;total_taxes;mf;rue;banque;agence
+3P;Tunis;24/02/2025;FAC250375;ETIQUETTES: IMPRESSION VMDB AVEC DECOUPE DE DIAMETRE 3CM;1000;0.05;19%;1;61.095;1%;50.000;11.095;1393859L/A/M/000;68 rue de l'or zone industrielle sidi daoued 2046;biat;jamel abdennaceur
+3P;Tunis;10/03/2025;FAC250512;ETIQUETTES: IMPRESSION VMDB AVEC DECOUPE DE DIAMETRE 3CM;2000;0.05;19%;1;121.19;1%;100.000;21.190;1393859L/A/M/000;68 rue de l'or zone industrielle sidi daoued 2046;biat;jamel abdennaceur
+3P;Tunis;21/11/2024;FAC241984;Impression Uv Sur support fournit;500;1.25;19%;1;752.188;1%;625.000;127.188;1393859L/A/M/000;68 rue de l'or zone industrielle sidi daoued 2046;biat;jamel abdennaceur

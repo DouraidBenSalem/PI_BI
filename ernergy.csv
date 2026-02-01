@@ -1,0 +1,5 @@
+societe;numero de facture;date_facturation;libelle produit;quantite;prix unitaire;montant ht;tva;montant hors taxe;timbre;montant ttc;mf;prestation_montant ht;prestation_tva;prestation_montant_tva;montant_tva
+VIVO ENERGY;32158669;28/02/2025;Shell Fuel Save Super Sans Plomb;144,157;2,0461;294,956;19%;305,883;1;365;1797689 EAM 000;10.927;19%;2.076;56.041
+VIVO ENERGY;32232390;31/03/2025;Shell Fuel Save Super Sans Plomb;93,465;2,0461;191,236;19%;198,32;1;237;1797689 EAM 000;7.084;19%;1.346;36.334
+VIVO ENERGY;32380653;31/05/2025;Shell Fuel Save Super Sans Plomb;66,535;2,046;136,133;19%;141,177;1;169;1797689 EAM 000;5.044;19%;0.958;25.865
+VIVO ENERGY;32303670;30/04/2025;Shell Fuel Save Super Sans Plomb;91,089;2,046;186,372;19%;193,277;1;231;1797689 EAM 000;6.905;19%;1.312;35.411

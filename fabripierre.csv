@@ -1,0 +1,9 @@
+societe;date;adresse;num_facture;designation;quantite;pu_ht;tva;montant_ht;timbre;net_a_payer;rue;fodec;total_tva;pu ttc;mf
+Fabripierre;21/02/2025;Sfax;20250007;ETERNA MEBSARA;20;16.64;19%;332.8;1;400.992;route de mahdia km 9 sfax;1%;63.864;20;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Bougie piccolo H 10;10;16.807;19%;168.07;1;1946.013;route de mahdia km 9 sfax;0%;510.545;20;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Lumina (Sans Lampe);10;42.017;19%;420.17;1;1946.013;route de mahdia km 9 sfax;0%;510.545;50;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Série Moai Brut;10;54.622;19%;546.22;1;1946.013;route de mahdia km 9 sfax;0%;510.545;65;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Bouddha Noir;5;18.487;19%;92.435;1;1946.013;route de mahdia km 9 sfax;0%;510.545;22;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Bouddha Dore;5;26.891;19%;134.455;1;1946.013;route de mahdia km 9 sfax;0%;510.545;32;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Tortue Noir;5;25.211;19%;126.055;1;1946.013;route de mahdia km 9 sfax;0%;510.545;30;1778021 GAM 000
+Fabripierre;05/02/2025;Sfax;20250006;Tortue Dore;5;29.412;19%;147.06;1;1946.013;route de mahdia km 9 sfax;0%;510.545;35;1778021 GAM 000

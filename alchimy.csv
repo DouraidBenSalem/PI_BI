@@ -1,0 +1,2 @@
+societe;num_facture;adresse;date;reference;designation;quantite;pu;tva;timbre;net_a_payer;total_ht;fodec;rue;mf;banque;total_tva
+ALCHIMY;FAC-000005;SOUKRA;12/02/2025;P-00002;REMPLISSAGE 7;1.2;80.000;7%;1.000;104.747;96.000;0.96;avenue mosquee erraoudha;169671/E/A/M/000;attijari bank;5.787
