@@ -1,0 +1,714 @@
+[
+  {
+    "name": "Diffuseur Nour",
+    "url": "https://www.kalys-designstore.com/produit/diffuseur-noor/",
+    "price": "55.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2026/01/1766484880994-1.png",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Diffuseur Roma",
+    "url": "https://www.kalys-designstore.com/produit/diffuseur-roma-2/",
+    "price": "35.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/diff-roma.png",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Coffret bougeoir Morgène",
+    "url": "https://www.kalys-designstore.com/produit/coffret-bougeoir-morgene/",
+    "price": "74.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/01/bougeoirs-Morjene-scaled.jpg",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le bougeoir Morgène",
+    "url": "https://www.kalys-designstore.com/produit/le-bougeoir-morgene/",
+    "price": "70.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/01/bougeoirs-Morjene-scaled.jpg",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le bougeoir Sahara PF",
+    "url": "https://www.kalys-designstore.com/produit/le-bougeoir-sahara-pf/",
+    "price": "70.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/bougeoir-sahara-pf.jpg",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Duo Sahara PF",
+    "url": "https://www.kalys-designstore.com/produit/duo-sahara-pf/",
+    "price": "140.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/duo-Sahara-PF.jpg",
+    "availability": "Rupture de stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le bougeoir Sahara MF",
+    "url": "https://www.kalys-designstore.com/produit/le-bougeoir-sahara-mf/",
+    "price": "75.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Bougeoir-Sahara-MF.jpg",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le bougeoir Sahara GF",
+    "url": "https://www.kalys-designstore.com/produit/duo-sahara-gf/",
+    "price": "80.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Bougeoir-Sahara-GF.jpg",
+    "availability": "Rupture de stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le pack Mirath",
+    "url": "https://www.kalys-designstore.com/produit/le-pack-mirath/",
+    "price": "110.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Pack-Mirath.png",
+    "availability": "Rupture de stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le pack Zouhour Premium",
+    "url": "https://www.kalys-designstore.com/produit/le-pack-zouhour-premium/",
+    "price": "93.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Pack-zouhour-bleu.png",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le pack Zouhour Prestige",
+    "url": "https://www.kalys-designstore.com/produit/le-pack-zouhour-prestige/",
+    "price": "133.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Pack-zouhour-Premium-Bleu.png",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Le pack Zouhour",
+    "url": "https://www.kalys-designstore.com/produit/le-pack-zouhour/",
+    "price": "53.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/pack-zouhour.jpg",
+    "availability": "En stock",
+    "category": "La touche déco"
+  },
+  {
+    "name": "Coffret ROMA Prestige",
+    "url": "https://www.kalys-designstore.com/produit/coffret-roma-prestige/",
+    "price": "220.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/12/Gemini_Generated_Image_uglb5juglb5juglb.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret ROMA",
+    "url": "https://www.kalys-designstore.com/produit/coffret-roma/",
+    "price": "90.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/coffret.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Pack Roma",
+    "url": "https://www.kalys-designstore.com/produit/diffuseur-roma/",
+    "price": "47.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/pack-roma.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Duo Lella Marbré",
+    "url": "https://www.kalys-designstore.com/produit/duo-lella-marbre/",
+    "price": "140.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/marbre.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Duo Vera",
+    "url": "https://www.kalys-designstore.com/produit/duo-vera/",
+    "price": "137.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/vera-bleu.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret KARA Prestige",
+    "url": "https://www.kalys-designstore.com/produit/coffret-kara-prestige/",
+    "price": "190.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/kara-miel-prestige.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Le coffret Zouhour Prestige",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-zouhour-prestige/",
+    "price": "153.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/zouhour-bleu-2.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret Héritage",
+    "url": "https://www.kalys-designstore.com/produit/coffret-heritage/",
+    "price": "127.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/bougeoir-rb.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Le coffret Mirath",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-mirath/",
+    "price": "130.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/mirathccoffret-scaled.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret Amwej Bleu GF",
+    "url": "https://www.kalys-designstore.com/produit/coffret-amwej-bleu-gf/",
+    "price": "109.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/10/amwej.png",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret bougeoir Morgène",
+    "url": "https://www.kalys-designstore.com/produit/coffret-bougeoir-morgene/",
+    "price": "74.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/01/bougeoirs-Morjene-scaled.jpg",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Coffret Premium Noja",
+    "url": "https://www.kalys-designstore.com/produit/coffret-premium-noja/",
+    "price": "99.500 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/10/Pack-Premium-Noja-noir.jpg",
+    "availability": "En stock",
+    "category": "Coffrets cadeaux"
+  },
+  {
+    "name": "Sélection de verres Lella craquelé Bleu foncé",
+    "url": "https://www.kalys-designstore.com/produit/selection-de-verres-lella-craquele-bleu-fonce/",
+    "price": "99.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2026/01/IMG_8766.png",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack Vera Craquelé",
+    "url": "https://www.kalys-designstore.com/produit/pack-vera-craquele/",
+    "price": "211.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2026/01/vera-M.png",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack Lella Marbré Miel",
+    "url": "https://www.kalys-designstore.com/produit/pack-lella-marbre-miel/",
+    "price": "220.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2026/01/Lella-marbre-carre.png",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Sélection de verres Lella craquelé Transparent",
+    "url": "https://www.kalys-designstore.com/produit/selection-luna-craquele-transparent/",
+    "price": "99.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/02/transparent2.jpg",
+    "availability": "Rupture de stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack LELLA Craquelé Turquoise",
+    "url": "https://www.kalys-designstore.com/produit/pack-lella-craquele-turquoise/",
+    "price": "164.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/02/Pack-Lella-Turquoise-2.jpg",
+    "availability": "Rupture de stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Le set Chourouk",
+    "url": "https://www.kalys-designstore.com/produit/le-set-chourouk/",
+    "price": "45.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/chourouk-Terracotta.png",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Le set Olea",
+    "url": "https://www.kalys-designstore.com/produit/le-set-olea/",
+    "price": "45.000 TND\n36.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Set-Olea.png",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack Lotus Bloom Desk",
+    "url": "https://www.kalys-designstore.com/produit/pack-lotus-bloom-desk/",
+    "price": "56.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/10/Bloom-Desk-vert-pastel.jpg",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Service à thé Tulipe",
+    "url": "https://www.kalys-designstore.com/produit/service-a-the-tulipe/",
+    "price": "59.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/10/Service-a-the-noir-ceramique.jpg",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack LELLA Craquelé Bleu foncé",
+    "url": "https://www.kalys-designstore.com/produit/pack-lella-craquele-bleu-fonce/",
+    "price": "164.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/05/Pack-Lella-Bleu-fonce.jpg",
+    "availability": "Rupture de stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Pack LELLA Craquelé Miel",
+    "url": "https://www.kalys-designstore.com/produit/pack-lella-craquele-miel/",
+    "price": "164.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/03/pack-Lella-miel.jpg",
+    "availability": "En stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "La carafe Lella Miel",
+    "url": "https://www.kalys-designstore.com/produit/la-carafe-lella-miel/",
+    "price": "65.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/KSTR-91-scaled-1.jpg",
+    "availability": "Rupture de stock",
+    "category": "Art de la table"
+  },
+  {
+    "name": "Boite Amwej PF",
+    "url": "https://www.kalys-designstore.com/produit/coffret-boite-amwej-pf/",
+    "price": "49.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/09/boite-amwej3.png",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "La boite Amwej Bleu GF",
+    "url": "https://www.kalys-designstore.com/produit/la-boite-amwej-bleu-gf/",
+    "price": "89.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/08/boite-amwej-scaled.png",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le mini couffin AMAL Vert",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-vert/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/DSC07220-2-scaled.jpg",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le mini couffin AMAL Gold",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-gold/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/DSC07136-22-scaled.jpg",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le mini couffin AMAL Lilas",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-lilas/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/violet2.png",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le pack Amwej",
+    "url": "https://www.kalys-designstore.com/produit/le-pack-amwej/",
+    "price": "138.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/pack-amwej-3.jpg",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "La boîte MINA Jaune",
+    "url": "https://www.kalys-designstore.com/produit/la-boite-mina-jaune/",
+    "price": "24.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/jaune.png",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "La boîte MINA Rose",
+    "url": "https://www.kalys-designstore.com/produit/la-boite-mina-rose/",
+    "price": "24.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/rose-1.png",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le sac ELISSA Vert",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-vert/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/vert2.png",
+    "availability": "Rupture de stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le sac ELISSA Corail",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-corail/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/IMG_6831-scaled-2.png",
+    "availability": "Rupture de stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le sac ELISSA Cognac",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-cognac/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/cognac2.png",
+    "availability": "Rupture de stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "La petite boîte NOJA Marron",
+    "url": "https://www.kalys-designstore.com/produit/la-petite-boite-noja-marron/",
+    "price": "40.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K122-23.jpg",
+    "availability": "En stock",
+    "category": "Rangements"
+  },
+  {
+    "name": "Le cône Nassije",
+    "url": "https://www.kalys-designstore.com/produit/cone-nassije/",
+    "price": "300.000 TND\n240.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Luminaire-3-scaled-1.jpg",
+    "availability": "En stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "L'entonnoir Nassije",
+    "url": "https://www.kalys-designstore.com/produit/lentonnoir-nassije/",
+    "price": "300.000 TND\n240.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Luminaire-2-4-scaled-1.jpg",
+    "availability": "En stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La tour Nassije",
+    "url": "https://www.kalys-designstore.com/produit/la-tour-nassije/",
+    "price": "240.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Luminaire-11-scaled-1.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Ksour",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-ksour/",
+    "price": "600.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Sans-titre-2.png",
+    "availability": "En stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Noor",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-noor/",
+    "price": "750.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Sans-titre-1-3.png",
+    "availability": "En stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Mooja Gold PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-mooja-gold-pf/",
+    "price": "160.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Packshot-LA-SUSPENSION-MOOJA-GOLD-1.png",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Doora Gold PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-doora-gold-pf/",
+    "price": "160.000 TND\n128.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Packshot-LA-SUSPENSION-DOORA-GOLD-1-1.png",
+    "availability": "En stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Doora Noire PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-doora-noire-pf/",
+    "price": "160.000 TND\n128.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/11/doora-noir.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Mooja Noire PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-mooja-noire-pf/",
+    "price": "160.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/10/suspension-mooja-noir-PF-1.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Mooja Gold",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-mooja-gold/",
+    "price": "220.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/10/mooja.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Mooja Noire",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-mooja-c-noire/",
+    "price": "220.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/10/suspension-mooja-noir.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "La suspension Doora Gold",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-doora-gold/",
+    "price": "220.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/10/doora-gold-GF.jpg",
+    "availability": "Rupture de stock",
+    "category": "Luminaires"
+  },
+  {
+    "name": "Pack Coussins Chèvre",
+    "url": "https://www.kalys-designstore.com/produit/pack-coussins-chevre/",
+    "price": "140.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/pack-coussins-chevres.jpg",
+    "availability": "En stock",
+    "category": "Linge de maison"
+  },
+  {
+    "name": "Le petit rectangle en chèvre",
+    "url": "https://www.kalys-designstore.com/produit/le-petit-rectangle-en-chevre/",
+    "price": "55.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K058___-3.jpg",
+    "availability": "En stock",
+    "category": "Linge de maison"
+  },
+  {
+    "name": "Le coussin en chèvre",
+    "url": "https://www.kalys-designstore.com/produit/le-carre-en-chevre/",
+    "price": "85.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K055-copie.jpg",
+    "availability": "En stock",
+    "category": "Linge de maison"
+  },
+  {
+    "name": "La peau de mouton",
+    "url": "https://www.kalys-designstore.com/produit/la-peau-de-mouton/",
+    "price": "99.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K054-2.jpg",
+    "availability": "En stock",
+    "category": "Linge de maison"
+  },
+  {
+    "name": "La peau de chèvre",
+    "url": "https://www.kalys-designstore.com/produit/la-peau-de-chevre/",
+    "price": "89.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K035-2.jpg",
+    "availability": "En stock",
+    "category": "Linge de maison"
+  },
+  {
+    "name": "Le set Olea",
+    "url": "https://www.kalys-designstore.com/produit/le-set-olea/",
+    "price": "45.000 TND\n36.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/11/Set-Olea.png",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "Le diffuseur Dar Vert pastel",
+    "url": "https://www.kalys-designstore.com/produit/le-diffuseur-dar-vert-pastel/",
+    "price": "36.000 TND\n30.600 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/DSC09973-scaled-1.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "Le diffuseur Dar Beige",
+    "url": "https://www.kalys-designstore.com/produit/le-diffuseur-dar-beige-3/",
+    "price": "36.000 TND\n30.600 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/DSC09889-scaled-1.jpg",
+    "availability": "Rupture de stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "Le diffuseur Dar Noir",
+    "url": "https://www.kalys-designstore.com/produit/le-diffuseur-dar-noir/",
+    "price": "36.000 TND\n30.600 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/diffuseur-Dar-3.png",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "Le cône Nassije",
+    "url": "https://www.kalys-designstore.com/produit/cone-nassije/",
+    "price": "300.000 TND\n240.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Luminaire-3-scaled-1.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "L'entonnoir Nassije",
+    "url": "https://www.kalys-designstore.com/produit/lentonnoir-nassije/",
+    "price": "300.000 TND\n240.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Luminaire-2-4-scaled-1.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "La suspension Doora Gold PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-doora-gold-pf/",
+    "price": "160.000 TND\n128.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/Packshot-LA-SUSPENSION-DOORA-GOLD-1-1.png",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "La suspension Doora Noire PF",
+    "url": "https://www.kalys-designstore.com/produit/la-suspension-doora-noire-pf/",
+    "price": "160.000 TND\n128.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2020/11/doora-noir.jpg",
+    "availability": "Rupture de stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "La grande boîte NOJA marron",
+    "url": "https://www.kalys-designstore.com/produit/la-grande-boite-noja-marron/",
+    "price": "75.000 TND\n63.750 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K146-2.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "La boîte NOJA nature",
+    "url": "https://www.kalys-designstore.com/produit/la-boite-noja-nature/",
+    "price": "56.000 TND\n47.600 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/K104-2.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "L'entonnoir",
+    "url": "https://www.kalys-designstore.com/produit/lentonnoir/",
+    "price": "240.000 TND\n192.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/1970/01/lentonnoir.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "La ruche",
+    "url": "https://www.kalys-designstore.com/produit/la-ruche/",
+    "price": "240.000 TND\n192.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/1970/01/la-ruche.jpg",
+    "availability": "En stock",
+    "category": "Les bonnes affaires"
+  },
+  {
+    "name": "Le Coffret Gratitude Vert pastel",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-gratitude-vert-pastel/",
+    "price": "85.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/07/coffret-gratitude.jpg",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le Coffret Gratitude Beige",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-gratitude-beige/",
+    "price": "85.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/07/coffret-gratitude-beige.jpg",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le mini couffin AMAL Vert",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-vert/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/DSC07220-2-scaled.jpg",
+    "availability": "En stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le mini couffin AMAL Gold",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-gold/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/DSC07136-22-scaled.jpg",
+    "availability": "En stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le mini couffin AMAL Lilas",
+    "url": "https://www.kalys-designstore.com/produit/le-mini-couffin-amal-lilas/",
+    "price": "180.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/06/violet2.png",
+    "availability": "En stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le Coffret Chourouk Rose",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-chourouk-rose/",
+    "price": "75.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/05/coffret-chourouk-rose.jpg",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le Coffret Chourouk Vert Pastel",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-chourouk-vert-pastel/",
+    "price": "75.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/05/coffret-chourouk-Vert-pastel.jpg",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le Coffret Chourouk Terracotta",
+    "url": "https://www.kalys-designstore.com/produit/le-coffret-chourouk-terracotta/",
+    "price": "75.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2025/05/coffret-chourouk-terracotta.jpg",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le sac ELISSA Vert",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-vert/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/vert2.png",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le sac ELISSA Corail",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-corail/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/IMG_6831-scaled-2.png",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le sac ELISSA Cognac",
+    "url": "https://www.kalys-designstore.com/produit/le-sac-elissa-cognac/",
+    "price": "390.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/09/cognac2.png",
+    "availability": "Rupture de stock",
+    "category": "Nouveautés"
+  },
+  {
+    "name": "Le bougeoir Héritage Rouge",
+    "url": "https://www.kalys-designstore.com/produit/le-bougeoir-heritage-rouge/",
+    "price": "55.000 TND",
+    "image_url": "https://www.kalys-designstore.com/wp-content/uploads/2024/04/bougeoir.jpg",
+    "availability": "En stock",
+    "category": "Nouveautés"
+  }
+]
